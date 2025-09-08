@@ -56,7 +56,11 @@ enterprise-architecture/
 
 ### 3) Initialize a Solution Architecture repo
 ```bash
-sfd init-sa payments-platform
+# SA repo with Mermaid
+sfd init-sa project-name --diagrams mermaid
+
+# SA repo with PlantUML (default)
+sfd init-sa project-name
 ```
 (init-sa installs Solution Architecture guardrails by default: pre-commit + CI)
 
@@ -219,8 +223,7 @@ Each pack:
 
 **Goal:** Let teams pick tools while keeping execution safe and predictable.
 
-- **Policy engine:** OPA/Rego (embedded lib by default; external allowed via plugin)  
-- **Diagrams:** PlantUML or Mermaid (choose at EA/SA/Feature scope)  
+- **Policy engine:** OPA/Rego (embedded lib by default; external allowed via plugin) 
 - **Spec/BDD:** SpecFlow / Cucumber (optional)  
 - **Linters & scanners:** gitleaks, dependency audit, language linters (Go/Node/Python, etc.)
 
